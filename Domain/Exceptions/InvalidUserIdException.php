@@ -1,7 +1,7 @@
 
 <?php
 
-class InvalidUserIdException extends InvalidArgumentException 
+class InvalidUserIdException extends InvalidArgumentException
 {
 
     public static function becauseValueIsEmpty()
